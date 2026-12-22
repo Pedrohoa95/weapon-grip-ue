@@ -1,5 +1,5 @@
 ---
-name: pegada-armas-ue
+name: weapon-grip-ue
 description: Posiciona as mãos do personagem em armas, ferramentas, arcos, varas e escudos na Unreal, em 1ª e 3ª pessoa, com uma pose medida no esqueleto e um script que acha o cabo de cada malha e grava o encaixe (socket). Use sempre que a mão estiver errada num item (pega na lâmina, dedos atravessam ou flutuam, arma torta ou virada, braço congelado ao andar em 3ª pessoa, arco sem puxar a corda), ao adicionar qualquer arma ou ferramenta nova, ou quando falarem em pegada, empunhadura, grip, hand IK, weapon socket ou "a mão não encosta", mesmo sem citar a skill.
 ---
 
