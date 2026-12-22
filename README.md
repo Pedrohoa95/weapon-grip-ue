@@ -9,3 +9,5 @@ Instalar:
 O método está em [SKILL.md](SKILL.md) e as medidas com as fontes em [references/pegadas.md](references/pegadas.md).
 
 Teste do script: `python scripts/encaixar_armas.py --teste`
+
+Licença: [MIT](LICENSE)
